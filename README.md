@@ -24,6 +24,7 @@
 | Emilly Ramalho Martins | Ciência de Dados |
 | Gabriel Vaz Ferreira | Ciência de Dados |
 | Israel Nicolas Amorim Corrêa | Ciência de Dados |
+| Ruan Patrick Diniz | Ciência de Dados |
 | Pedro Henrique | Automação e IA |
 
 ## 2. Contextualização
