@@ -1,4 +1,0 @@
-pandas>=2.2
-matplotlib>=3.10
-scipy>=1.11
-jupyterlab>=4.0
